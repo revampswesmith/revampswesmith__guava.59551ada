@@ -1,0 +1,15 @@
+{
+    "benchmark": "guava",
+    "passed_tests": [
+        "testConstructor1",
+        "testConstructor2",
+        "testGet",
+        "testContainsKey",
+        "testContainsValue",
+        "testHashCode"
+    ],
+    "total_tests": 6,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/guava/build/libs/guava-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/guava/stats",
+    "failed": []
+}
